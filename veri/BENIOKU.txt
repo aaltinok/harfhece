@@ -1,0 +1,5 @@
+TDK sözlük dosyasını buraya "tdk_sozluk.json" adıyla koyun.
+Desteklenen biçimler: JSON dizisi  [{"madde": "..."}, ...]   veya satır satır JSON.
+Anahtar adı "madde" (alternatif: "kelime", "word"). İsteğe bağlı "lisan" alanı köken olarak gösterilir.
+Dosya yoksa uygulama yerleşik örnek metinle (yalnızca demo) açılır; ya da kenar çubuğundan yükleyebilirsiniz.
+Veri kaynağını (depo adresi, lisans, indirme tarihi) raporunuzda belirtin.
